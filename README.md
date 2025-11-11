@@ -20,9 +20,9 @@ The decision to use **Bootstrap** and **vanilla HTML/CSS** instead of a modern J
 These fonts were chosen for their readability and professional appearance. *Lato* is neutral and modern, while *Oswald* adds a subtle warmth suited to healthcare and human-centered themes. Together they convey trust, care, and clarity.
 
 ### Color Palette
-- **Primary Color**: `#2E4057` – a muted navy for stability and professionalism  
-- **Secondary Color**: `#E9ECEF` – a soft gray background that keeps the design light and approachable  
-- **Accent Color**: `#5A9E8E` – a subdued green to represent healing and compassion  
+- **Primary Color**: `#3092D0` – a muted navy for stability and professionalism  
+- **Secondary Color**: `#b9b9b9` – a soft gray background that keeps the design light and approachable  
+- **Accent Color**: `#ffe0af` – a subdued yello to represent healing and compassion  
 
 The overall tone avoids bright or overly playful colors, maintaining a **sense of calm, respect, and reassurance** consistent with the nature of hospice care.
 
