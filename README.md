@@ -14,8 +14,8 @@ The decision to use **Bootstrap** and **vanilla HTML/CSS** instead of a modern J
 ## Design Choices
 
 ### Fonts
-- **Primary Font**: *Open Sans*  
-- **Secondary Font**: *Lora* (used for headings and highlights)
+- **Primary Font**: *Lato*  
+- **Secondary Font**: *Oswald* (used for headings and highlights)
 
 These fonts were chosen for their readability and professional appearance. *Open Sans* is neutral and modern, while *Lora* adds a subtle warmth suited to healthcare and human-centered themes. Together they convey trust, care, and clarity.
 
