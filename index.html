@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Required meta -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>New Vision Hospice | Secure Hospice & Palliative Referrals</title>
+  <meta name="description" content="Serving California families and clinicians with secure hospice and palliative referrals — real navigators available 24/7.">
+  <meta name="keywords" content="hospice, palliative care, referrals, California, HIPAA compliant">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="New Vision Hospice">
+  <meta property="og:description" content="Get your loved one matched to care, fast and safely. Real navigators available 24/7.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/HeroImage.png">
+  <meta property="og:url" content="https://example.com/"> <!-- replace -->
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="images/newVision_icon.png">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand-blue:#3092D0;
+      --brand-tan:#E0CDAD;
+      --brand-gray:#B9B9B9;
+      --brand-off:#FBFBFB;
+      --radius:1.2rem;
+    }
+    body{font-family: 'Lato', sans-serif; background: var(--brand-off); color:#222;}
+    h1,h2,h3,h4,h5{font-family:'Oswald', sans-serif; letter-spacing:.2px;}
+
+    /* Navbar */
+    .navbar{background: var(--brand-blue);} 
+    /* .navbar .nav-link, .navbar-brand, .navbar span, .navbar a{color:#fff !important} */
+    .brand-logo{height:38px}
+
+    /* Hero */
+    .hero{
+      position:relative; overflow:hidden; background:linear-gradient(135deg, var(--brand-blue) 0%, #1f6ea3 100%);
+      color:#fff;
+    }
+    .hero .hero-img{border-radius: var(--radius);}
+    .hero .badge-icon{width:52px;height:52px; background:#fff; color:var(--brand-blue); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.4rem; box-shadow:0 6px 16px rgba(0,0,0,.1)}
+    .cta-primary{background:#ffd27d; color:#1c2a36; border:none}
+    .cta-primary:hover{background:#ffcb66; color:#1c2a36}
+    .cta-outline{border:2px solid #8fd1ff; color:#fff}
+    .cta-outline:hover{background:#0a5f8e; color:#fff}
+
+    /* Section shells */
+    .section{padding:72px 0}
+    .muted{color:#4f5b66}
+
+    /* How it works */
+    .how-card{border:none; border-radius: var(--radius); background:#fff; box-shadow:0 10px 24px rgba(0,0,0,.06)}
+    .how-num{width:44px;height:44px;border-radius:50%; background:var(--brand-blue); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700}
+    .info-strip{font-family:'Oswald',sans-serif; font-size:1.25rem}
+
+    /* Care options */
+    .care-wrap{background:var(--brand-tan);}
+    .care-card{background:var(--brand-blue); color:#fff; border-radius: var(--radius); padding:28px; box-shadow:0 10px 24px rgba(0,0,0,.08)}
+    .care-card h3{color:#fff}
+    .care-img{border-radius: 1rem; overflow:hidden}
+
+    /* Footer CTA */
+    .cta-wrap{background:var(--brand-blue); color:#fff; border-radius: var(--radius)}
+
+    /* Modal */
+    .modal-header{background:var(--brand-blue); color:#fff}
+
+    /* Small helpers */
+    .rounded-20{border-radius:20px}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+        <img src="images/NewVision_logo.png" alt="New Vision Hospice" class="brand-logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nvNav" aria-controls="nvNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nvNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#how">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#care">Care Options</a></li>
+          <li class="nav-item"><a class="btn btn-sm btn-light ms-lg-2" href="tel:18664304611"><i class="bi bi-telephone-outbound me-1"></i>866-430-4611</a></li>
+          <li class="nav-item"><button class="btn btn-warning btn-sm ms-lg-2" data-bs-toggle="modal" data-bs-target="#referralModal">Start A Referral</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero py-5" id="top">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-semibold">Get your loved one matched to care, fast and safely.</h1>
+          <p class="lead mt-3">Serving California families and clinicians with secure hospice and palliative referrals — real navigators available 24/7.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <button class="btn cta-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#referralModal"><i class="bi bi-clipboard2-plus me-2"></i>Start a Referral</button>
+            <a class="btn cta-outline btn-lg px-4" href="tel:18664304611"><i class="bi bi-telephone-outbound me-2"></i>Call 24/7: 866-430-4611</a>
+          </div>
+          <div class="d-flex gap-4 align-items-center mt-5">
+            <div class="d-flex align-items-center gap-2"><div class="badge-icon"><i class="bi bi-shield-lock"></i></div><span>HIPAA‑Compliant</span></div>
+            <div class="d-flex align-items-center gap-2"><div class="badge-icon"><i class="bi bi-award"></i></div><span>Medicare Expertise</span></div>
+            <div class="d-flex align-items-center gap-2"><div class="badge-icon"><i class="bi bi-clock-history"></i></div><span>24/7 Availability</span></div>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center">
+          <img class="img-fluid hero-img" src="images/HeroImage.png" alt="Caregiver with older adult">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOW IT WORKS -->
+  <section class="section bg-light" id="how">
+    <div class="container">
+      <div class="mb-4 text-center">
+        <h2>How It Works.</h2>
+        <p class="muted">Simple, secure, and fast.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="how-card p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-2"><div class="how-num">1</div><h5 class="mb-0">Intake</h5></div>
+            <p class="mb-3">Submit a short, HIPAA-aware form or call our team. We gather basic details — no medical records required.</p>
+            <img src="images/image1.jpg" class="img-fluid rounded-20" alt="Intake">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="how-card p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-2"><div class="how-num">2</div><h5 class="mb-0">Matching</h5></div>
+            <p class="mb-3">We identify hospice or palliative partners that meet your loved one’s location, insurance, and cultural preferences.</p>
+            <img src="images/image2.jpg" class="img-fluid rounded-20" alt="Matching">
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="how-card p-4 h-100">
+            <div class="d-flex align-items-center gap-2 mb-2"><div class="how-num">3</div><h5 class="mb-0">Warm Hand‑off</h5></div>
+            <p class="mb-3">A care navigator personally connects you to the selected agency and ensures smooth follow‑through within 24–48 hours.</p>
+            <img src="images/image3.jpg" class="img-fluid rounded-20" alt="Warm handoff">
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 info-strip">
+        <div>Average Placement Time: <strong>1–2 days</strong></div>
+        <div class="text-muted" style="font-family: Lato, sans-serif; font-weight:400">Real humans, no call centers.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARE OPTIONS -->
+  <section class="section care-wrap" id="care">
+    <div class="container">
+      <h2 class="text-center mb-4">Care Options</h2>
+
+      <!-- Hospice -->
+      <div class="row g-4 align-items-center mb-4">
+        <div class="col-lg-7">
+          <div class="care-card h-100">
+            <h3>Hospice Care</h3>
+            <p>Comfort-focused care for patients nearing end-of-life. Includes nursing, pain management, social work, and spiritual support.</p>
+            <p>Hospice care focuses on comfort, dignity, and quality of life for people in the final stage of a terminal illness. Instead of curative treatment, the goal is to ease pain, manage symptoms, and support emotional and spiritual well-being. Hospice teams typically include nurses, aides, social workers, chaplains, and volunteers.</p>
+            <p>Care is usually provided at home, in a facility, or in an inpatient hospice center — wherever the patient feels most at peace. It’s covered by Medicare, Medicaid, and most private insurance, with no cost to families.</p>
+            <div class="mt-2"><span class="badge bg-light text-dark">Best for</span> <span class="ms-2">Patients with a life expectancy of six months or less, when comfort becomes the priority.</span></div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="care-img"><img src="images/image4.jpg" class="img-fluid" alt="Hospice care"></div>
+        </div>
+      </div>
+
+      <!-- Palliative -->
+      <div class="row g-4 align-items-center flex-lg-row-reverse">
+        <div class="col-lg-7">
+          <div class="care-card h-100">
+            <h3>Palliative Care</h3>
+            <p>Symptom and stress management for serious illness — available alongside treatment. Ideal for earlier stages.</p>
+            <p>Palliative care helps people living with serious illnesses — such as cancer, heart failure, COPD, or neurological conditions — by reducing pain, anxiety, and side effects of treatment. Unlike hospice, palliative care can begin at any stage of illness and run alongside active treatment.</p>
+            <p>It focuses on symptom relief, emotional support, and coordinated communication between patients, families, and clinicians. Services may include nurse visits, social work, advance care planning, and tele‑palliative check‑ins.</p>
+            <div class="mt-2"><span class="badge bg-light text-dark">Best for</span> <span class="ms-2">Patients still pursuing treatment who need help managing symptoms and improving daily comfort.</span></div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="care-img"><img src="images/image5.jpg" class="img-fluid" alt="Palliative care"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-wrap p-4 p-lg-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <img src="images/image6.jpg" class="img-fluid rounded-20" alt="Care team">
+          </div>
+          <div class="col-lg-7">
+            <h2>Ready To Begin?</h2>
+            <p class="lead">Start your referral securely, or speak with a navigator anytime.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-light btn-lg" href="tel:18664304611"><i class="bi bi-telephone-outbound me-2"></i>Call 24/7: 866-430-4611</a>
+              <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#referralModal"><i class="bi bi-clipboard2-plus me-2"></i>Request a Callback</button>
+              <button class="btn btn-dark btn-lg" data-bs-toggle="modal" data-bs-target="#referralModal">Start a Referral</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- OPTIONAL FAQ -->
+      <div class="mt-5">
+        <h3 class="text-center mb-3">Questions, Answered</h3>
+        <div class="accordion" id="faq">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q1"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1">Is my information HIPAA‑compliant?</button></h2>
+            <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Yes. We follow privacy‑first practices and only collect what is necessary to begin a referral.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2">How long does placement take?</button></h2>
+            <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Most families are connected within <strong>1–2 days</strong>, depending on location and needs.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3">What if I’m not sure which care type I need?</button></h2>
+            <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Choose “Unsure” in the form — a navigator will help you decide between hospice and palliative options.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-dark text-white-50">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="d-flex align-items-center gap-2">
+        <img src="images/newVision_icon.png" width="28" height="28" alt="NV icon">
+        <span>© <span id="year"></span> New Vision Hospice</span>
+      </div>
+      <div class="small">Serving California families & clinicians</div>
+    </div>
+  </footer>
+
+  <!-- REFERRAL MODAL -->
+  <div class="modal fade" id="referralModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Start a Referral</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="referralForm" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" required>
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone</label>
+              <input type="tel" class="form-control" id="phone" placeholder="e.g., 555-123-4567" pattern="^[0-9\-\+\(\)\s]{7,}$" required>
+              <div class="invalid-feedback">Please enter a valid phone number.</div>
+            </div>
+            <div class="mb-3">
+              <label for="zip" class="form-label">ZIP code</label>
+              <input type="text" class="form-control" id="zip" pattern="^\d{5}(?:-\d{4})?$" placeholder="e.g., 94105" required>
+              <div class="invalid-feedback">Please enter a valid ZIP code.</div>
+            </div>
+            <div class="mb-3">
+              <label for="careType" class="form-label">Type of care</label>
+              <select id="careType" class="form-select" required>
+                <option value="" selected disabled>Choose…</option>
+                <option>Hospice</option>
+                <option>Palliative</option>
+                <option>Unsure</option>
+              </select>
+              <div class="invalid-feedback">Please choose a care type.</div>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+          </form>
+          <div id="formMessage" class="mt-3"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
+      });
+    });
+
+    // Form validation + localStorage + mock POST
+    const form = document.getElementById('referralForm');
+    const msg = document.getElementById('formMessage');
+
+    function getKey(payload){
+      return `${payload.name.trim().toLowerCase()}|${payload.phone.trim()}|${payload.zip.trim()}|${payload.careType}`;
+    }
+
+    function alreadySubmitted(payload){
+      const key = getKey(payload);
+      const existing = JSON.parse(localStorage.getItem('nv_referrals') || '[]');
+      return existing.includes(key);
+    }
+
+    function saveSubmission(payload){
+      const key = getKey(payload);
+      const existing = JSON.parse(localStorage.getItem('nv_referrals') || '[]');
+      if(!existing.includes(key)){
+        existing.push(key);
+        localStorage.setItem('nv_referrals', JSON.stringify(existing));
+      }
+    }
+
+    form.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      e.stopPropagation();
+      form.classList.add('was-validated');
+      if(!form.checkValidity()) return;
+
+      const payload = {
+        name: document.getElementById('name').value,
+        phone: document.getElementById('phone').value,
+        zip: document.getElementById('zip').value,
+        careType: document.getElementById('careType').value
+      };
+
+      // Duplicate check
+      if(alreadySubmitted(payload)){
+        msg.innerHTML = `<div class="alert alert-warning">Your application was submitted earlier. Please wait for our representative's call.</div>`;
+        return;
+      }
+
+      try{
+        // Mock POST
+        const res = await fetch('https://jsonplaceholder.typicode.com/posts',{
+          method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)
+        });
+        if(res.ok){
+          saveSubmission(payload);
+          msg.innerHTML = `<div class="alert alert-success">Thank you! Your referral has been received. A navigator will contact you shortly.</div>`;
+          form.reset();
+          form.classList.remove('was-validated');
+        }else{
+          throw new Error('Network response was not ok');
+        }
+      }catch(err){
+        msg.innerHTML = `<div class="alert alert-danger">We couldn't submit at the moment. Please try again or call <a class="link-light" href="tel:18664304611">866‑430‑4611</a>.</div>`;
+      }
+    });
+  </script>
+</body>
+</html>
