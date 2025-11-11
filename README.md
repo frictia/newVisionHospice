@@ -14,10 +14,10 @@ The decision to use **Bootstrap** and **vanilla HTML/CSS** instead of a modern J
 ## Design Choices
 
 ### Fonts
-- **Primary Font**: *Lato*  
-- **Secondary Font**: *Oswald* (used for headings and highlights)
-
-These fonts were chosen for their readability and professional appearance. *Open Sans* is neutral and modern, while *Lora* adds a subtle warmth suited to healthcare and human-centered themes. Together they convey trust, care, and clarity.
+- **Primary Font**: *Lato*  facllback: Open Sans
+- **Secondary Font**: *Oswald* (used for headings and highlights) Fallback: System UI
+  
+These fonts were chosen for their readability and professional appearance. *Lato* is neutral and modern, while *Oswald* adds a subtle warmth suited to healthcare and human-centered themes. Together they convey trust, care, and clarity.
 
 ### Color Palette
 - **Primary Color**: `#2E4057` – a muted navy for stability and professionalism  
